@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Fatima El Houm</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="Logo">Fatima<span>.</span></div>
+            <div class="links">
+                <a href="#home">Accueil</a>
+                <a href="#about">À propos</a>
+                <a href="#certificats">Certificats</a>
+                <a href="#activities">Activités</a>
+                <a href="#skills">Compétences</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home" onclick="cancel()">Accueil</a>
+                <a href="#about" onclick="cancel()">À propos</a>
+                <a href="#certificats" onclick="cancel()">Certificats</a>
+                <a href="#activities" onclick="cancel()">Activités</a>
+                <a href="#skills" onclick="cancel()">Compétences</a>
+                <a href="#contact" onclick="cancel()">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="main-container">
+            <div class="content">
+                <h1 data-aos="fade-left">Bonjour, je suis<br><span>Fatima El-Houm</span></h1>
+                
+                <div class="typewriter">
+                    Je suis <span class="text"></span>
+                </div>
+
+                <p>
+                    Étudiante en <strong>Génie Logiciel</strong> à la Faculté des Sciences et Techniques d'Errachidia (FSTE). 
+                    Je me passionne pour la convergence entre <strong> le Développement Fullstack </strong> , <strong> Big Data </strong> et <strong>l'Intelligence Artificielle</strong> .
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/fatima-el-houm-319912309" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Fatima-ELHOUM" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto: msfatimaelhoum@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+
+                <a href="mon-CV.pdf" download class="btn-download">
+                    <i class="fa-solid fa-download"></i> Télécharger mon CV
+                </a>
+            </div>
+
+            <div class="image">
+                <img src="Image.jpg" alt="Photo de Profil">
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">À Propos</h2>
+        <div class="about-content">
+            <div class="about-card">
+                <p>
+                  Actuellement étudiante en <strong>Génie Logiciel</strong> à la Faculté des Sciences et Techniques d'Errachidia (FSTE), je développe une expertise hybride alliant <strong>le Développement d'applications (Web & Mobile)</strong> à l'exploitation des données <strong>(Big Data, IA et Systèmes d'Information).</strong>
+                Mon parcours académique m'a permis d'acquérir des compétences solides en conception logicielle, en analyse de données et en programmation <strong>(Java, Python, SQL, Technologies Web)</strong>.
+                Passionnée par les technologies émergentes, je suis déterminée à appliquer mes connaissances dans des projets innovants et à contribuer à des solutions numériques performantes pour répondre aux besoins du marché.
+                En parallèle de mes études, je consolide mon savoir-faire pratique à travers divers projets techniques et mon engagement associatif, ce qui renforce mon désir de poursuivre une carrière dynamique au carrefour de l'ingénierie logicielle et de l'intelligence des données.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificats">
+        <h2 class="section-title">Mes Certifications</h2>
+        <div class="cert-container">
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <div class="cert-info">
+                    <h3>Introduction to Neural Networks</h3>
+                    <span class="cert-issuer">Plateforme : Great Learning</span>
+                    <p>Compréhension de l'architecture des réseaux de neurones.</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+                <div class="cert-info">
+                    <h3>AI Fundamentals</h3>
+                    <span class="cert-issuer">Plateforme : Great Learning</span>
+                    <p>Maîtrise des fondamentaux : NLP, Vision par ordinateur.</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="cert-info">
+                    <h3>Introduction to AI</h3>
+                    <span class="cert-issuer">Plateforme : Great Learning</span>
+                    <p>Vue d'ensemble sur l'IA et ses applications modernes.</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="cert-info">
+                    <h3>AI for Beginners</h3>
+                    <span class="cert-issuer">Plateforme : HP LIFE</span>
+                    <p>Fondamentaux du Machine Learning et du Deep Learning.</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="cert-info">
+                    <h3>Développement Web</h3>
+                    <span class="cert-issuer">Plateforme : M3aarf</span>
+                    <p>Création d'applications web dynamiques (HTML, CSS, JS).</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <div class="cert-info">
+                    <h3>C Programming Language</h3>
+                    <span class="cert-issuer">Plateforme : M3aarf</span>
+                    <p>Programmation structurée et algorithmique en C.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="activities">
+        <h2 class="section-title">Activités Parascolaires</h2>
+        <div class="activities-container">
+            
+            <div class="activity-card">
+                <div class="activity-img">
+                    <i class="fa-solid fa-users-gear"></i>
+                </div>
+                <div class="activity-content">
+                    <h3>Méga Hackathon Panafricain</h3>
+                    <span class="activity-org">Enactus FST Errachidia | Orange Digital Center</span>
+                    <p>
+                        J'ai eu le privilège de participer au <strong> MegaHackathon </strong> 
+                        au sein de l'équipe <strong> Enactus FSTE </strong>.
+                        Cette expérience immersive m'a permis de collaborer avec des esprits innovants pour co-créer <strong> CLOSTIC </strong>,
+                        une initiative technologique visant un impact social concret. Une aventure qui a renforcé mes compétences en travail d'équipe et en gestion de projet.
+                    </p>
+                </div>
+            </div>
+
+            <div class="activity-card">
+                <div class="activity-img">
+                    <i class="fa-solid fa-hands-holding-child"></i>
+                </div>
+                <div class="activity-content">
+                    <h3>Mentorat & Responsable RH</h3>
+                    <span class="activity-org">Club DigiGirlz FSTE</span>
+                    <p>
+                        En tant que Mentor et RH au sein du programme DigiGirlz, j'ai l'honneur d'encourager et d'encadrer des lycéennes passionnées par les <strong>STEM</strong>.
+                        Je les aide à explorer les sciences et technologies pour relever des défis sociaux locaux.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Compétences</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Langage C</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>SQL</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contactez-moi</h2>
+        <div class="contact-info">
+            <a href="mailto:msfatimaelhoum@gmail.com">
+                <i class="fa-solid fa-envelope"></i> msfatimaelhoum@gmail.com
+            </a>
+            <a href="tel:+212639570555">
+                <i class="fa-solid fa-phone"></i> +212 6 39570555
+            </a>
+            <a href="https://www.linkedin.com/in/fatima-el-houm-319912309" target="_blank">
+                <i class="fa-brands fa-linkedin"></i> Profil LinkedIn
+            </a>
+            <a href="https://github.com/Fatima-ELHOUM" target="_blank">
+                <i class="fa-brands fa-github"></i> Mon GitHub
+            </a>
+            <a href="#">
+                <i class="fa-solid fa-location-dot"></i> Errachidia, Maroc
+            </a>
+        </div>
+    </section>
+
+    <script>
+        const text = document.querySelector(".text");
+        const txt = ["Étudiante en Génie Logiciel", "Membre Associatif"];
+        
+        let i = 0;
+        let timer;
+
+        function typingEffect() {
+            let word = txt[i].split("");
+            var loopTyping = function() {
+                if (word.length > 0) {
+                    text.innerHTML += word.shift();
+                } else {
+                    setTimeout(deletingEffect, 2000);
+                    return false;
+                }
+                timer = setTimeout(loopTyping, 100);
+            };
+            loopTyping();
+        }
+
+        function deletingEffect() {
+            let word = txt[i].split("");
+            var loopDeleting = function() {
+                if (word.length > 0) {
+                    word.pop();
+                    text.innerHTML = word.join("");
+                } else {
+                    if (txt.length > (i + 1)) {
+                        i++;
+                    } else {
+                        i = 0;
+                    }
+                    typingEffect();
+                    return false;
+                }
+                timer = setTimeout(loopDeleting, 50);
+            };
+            loopDeleting();
+        }
+
+        typingEffect();
+
+        function hamburg(){
+            const navbar = document.querySelector(".dropdown");
+            navbar.style.transform = "translateY(0px)";
+        }
+        function cancel(){
+            const navbar = document.querySelector(".dropdown");
+            navbar.style.transform = "translateY(-100%)";
+        }
+    </script>
+</body>
+</html>
